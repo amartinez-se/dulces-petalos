@@ -1,0 +1,4 @@
+{
+  "/api/product": "/product",
+  "/api/product/:id": "/product/:id"
+}

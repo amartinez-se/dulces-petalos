@@ -1,0 +1,54 @@
+{
+    "product": [
+    {
+      "id": 1,
+      "name": "Orquídea",
+      "binomialName": "Phalaenopsis",
+      "price": 25,
+      "imgUrl": "https://images.ejemplo.com/orquidea.jpg",
+      "wateringsPerWeek": 1,
+      "fertilizerType": "phosphorus",
+      "heightInCm": 40
+    },
+    {
+      "id": 2,
+      "name": "Cactus de Asiento",
+      "binomialName": "Echinocactus grusonii",
+      "price": 15,
+      "imgUrl": "https://images.ejemplo.com/cactus.jpg",
+      "wateringsPerWeek": 0,
+      "fertilizerType": "nitrogen",
+      "heightInCm": 20
+    },
+    {
+      "id": 3,
+      "name": "Bonsai de Enebro",
+      "binomialName": "Juniperus",
+      "price": 55,
+      "imgUrl": "https://images.ejemplo.com/bonsai.jpg",
+      "wateringsPerWeek": 3,
+      "fertilizerType": "nitrogen",
+      "heightInCm": 30
+    },
+    {
+      "id": 4,
+      "name": "Lavanda",
+      "binomialName": "Lavandula",
+      "price": 10,
+      "imgUrl": "https://images.ejemplo.com/lavanda.jpg",
+      "wateringsPerWeek": 2,
+      "fertilizerType": "phosphorus",
+      "heightInCm": 50
+    },
+    {
+      "id": 5,
+      "name": "Helecho Espada",
+      "binomialName": "Nephrolepis exaltata",
+      "price": 18,
+      "imgUrl": "https://images.ejemplo.com/helecho.jpg",
+      "wateringsPerWeek": 4,
+      "fertilizerType": "nitrogen",
+      "heightInCm": 60
+    }
+  ]
+}
