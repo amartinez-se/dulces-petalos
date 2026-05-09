@@ -5,7 +5,7 @@
       "name": "Orquídea",
       "binomialName": "Phalaenopsis",
       "price": 25,
-      "imgUrl": "https://images.ejemplo.com/orquidea.jpg",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg",
       "wateringsPerWeek": 1,
       "fertilizerType": "phosphorus",
       "heightInCm": 40
@@ -15,7 +15,7 @@
       "name": "Cactus de Asiento",
       "binomialName": "Echinocactus grusonii",
       "price": 15,
-      "imgUrl": "https://images.ejemplo.com/cactus.jpg",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Echinocactus_grusonii_001.JPG/960px-Echinocactus_grusonii_001.JPG",
       "wateringsPerWeek": 0,
       "fertilizerType": "nitrogen",
       "heightInCm": 20
@@ -25,7 +25,7 @@
       "name": "Bonsai de Enebro",
       "binomialName": "Juniperus",
       "price": 55,
-      "imgUrl": "https://images.ejemplo.com/bonsai.jpg",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bonsai%2C_Kenshin_Toge.jpg/960px-Bonsai%2C_Kenshin_Toge.jpg",
       "wateringsPerWeek": 3,
       "fertilizerType": "nitrogen",
       "heightInCm": 30
@@ -35,7 +35,7 @@
       "name": "Lavanda",
       "binomialName": "Lavandula",
       "price": 10,
-      "imgUrl": "https://images.ejemplo.com/lavanda.jpg",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Single_lavender_flower02.jpg/960px-Single_lavender_flower02.jpg",
       "wateringsPerWeek": 2,
       "fertilizerType": "phosphorus",
       "heightInCm": 50
@@ -45,7 +45,7 @@
       "name": "Helecho Espada",
       "binomialName": "Nephrolepis exaltata",
       "price": 18,
-      "imgUrl": "https://images.ejemplo.com/helecho.jpg",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Boston_Fern_%282873392811%29.png",
       "wateringsPerWeek": 4,
       "fertilizerType": "nitrogen",
       "heightInCm": 60
