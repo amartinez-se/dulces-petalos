@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
-import type { Product } from '../types/product'
-import Image from './Image'
+import type { Product } from '../../domain/Product'
+import Image from '../../../shared/ui/Image'
 
 interface ItemProps {
   product: Product

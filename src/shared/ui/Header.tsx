@@ -11,10 +11,9 @@ interface HeaderProps {
 
 function Header({ breadcrumbs }: HeaderProps) {
   return (
-    <header className="border-b border-gray-100 bg-white shadow-sm">
+    <header className="sticky top-0 z-10 border-b border-gray-100 bg-white shadow-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link to="/" className="flex items-center gap-2 font-display text-3xl font-semibold text-gray-900 tracking-tight">
-          <span aria-hidden="true">🌸</span>
+        <Link to="/" className="flex items-center gap-2 font-display text-3xl text-gray-900 tracking-tight">
           Dulces Pétalos
         </Link>
 

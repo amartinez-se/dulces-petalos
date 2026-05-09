@@ -1,28 +1,10 @@
-import { useEffect, useState } from 'react'
-import { fetchAllProducts } from '../api/products'
-import Header from '../components/Header'
+import { useProductList } from '../hooks/useProductList'
+import Header from '../../../shared/ui/Header'
+import Search from '../../../shared/ui/Search'
 import Item from '../components/Item'
-import Search from '../components/Search'
-import type { Product } from '../types/product'
 
-function Home() {
-  const [products, setProducts] = useState<Product[]>([])
-  const [query, setQuery] = useState('')
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
-
-  useEffect(() => {
-    fetchAllProducts()
-      .then(setProducts)
-      .catch((err: unknown) => setError(err instanceof Error ? err.message : 'Error desconocido'))
-      .finally(() => setLoading(false))
-  }, [])
-
-  const filtered = products.filter(
-    (p) =>
-      p.name.toLowerCase().includes(query.toLowerCase()) ||
-      p.binomialName.toLowerCase().includes(query.toLowerCase()),
-  )
+function ProductListPage() {
+  const { products, loading, error, query, setQuery } = useProductList()
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -41,19 +23,8 @@ function Home() {
               fill="none"
               viewBox="0 0 24 24"
             >
-              <circle
-                className="opacity-25"
-                cx="12"
-                cy="12"
-                r="10"
-                stroke="currentColor"
-                strokeWidth="4"
-              />
-              <path
-                className="opacity-75"
-                fill="currentColor"
-                d="M4 12a8 8 0 018-8v8H4z"
-              />
+              <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+              <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" />
             </svg>
           </div>
         )}
@@ -65,11 +36,11 @@ function Home() {
         {!loading && !error && (
           <>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {filtered.map((product) => (
+              {products.map((product) => (
                 <Item key={product.id} product={product} />
               ))}
             </div>
-            {filtered.length === 0 && (
+            {products.length === 0 && (
               <p className="py-20 text-center text-gray-400">
                 No se encontraron plantas para &ldquo;{query}&rdquo;
               </p>
@@ -81,4 +52,4 @@ function Home() {
   )
 }
 
-export default Home
+export default ProductListPage

@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import { describe, it, expect } from 'vitest'
-import type { Product } from '../types/product'
+import type { Product } from '../../domain/Product'
 import Description from './Description'
 
 const base: Product = {

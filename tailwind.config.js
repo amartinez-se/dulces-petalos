@@ -17,7 +17,7 @@ export default {
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
-        display: ['Cormorant Garamond', 'Georgia', 'serif'],
+        display: ['Lobster', 'Georgia', 'serif'],
       },
     },
   },
