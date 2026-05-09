@@ -1,7 +1,7 @@
 import type { ProductRepository } from '../application/ports/ProductRepository'
 import type { Product } from '../domain/Product'
 
-const BASE = '/api/product'
+const BASE = `${import.meta.env.VITE_API_BASE_URL ?? ''}/api/product`
 
 export class HttpProductRepository implements ProductRepository {
   async getAll(): Promise<Product[]> {
